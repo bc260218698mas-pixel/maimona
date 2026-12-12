@@ -7,7 +7,7 @@ Welcome to my GitHub profile!
 
 ## 🌐 My Live Websites
 
-- [My First Website]([https://lnkd.in/d_uey-6t])
+- [My First Website]([https://quest-uj.vercel.app/])
 - [My Second Website](https://lnkd.in/d5wwjxuv)
 
 ## 💻 My Skills
